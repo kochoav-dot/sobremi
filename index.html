@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katherine Ochoa — Arquitectura & Diseño</title>
+  <meta name="description" content="Portafolio profesional de Katherine Ochoa, estudiante de Arquitectura en la Universidad Nacional de Ingeniería, Lima, Perú. Diseñando espacios que conectan naturaleza, tecnología y personas." />
+  <meta property="og:title" content="Katherine Ochoa — Arquitectura & Diseño" />
+  <meta property="og:description" content="Diseñando espacios que conectan naturaleza, tecnología y personas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-logo" aria-label="Katherine Ochoa - inicio">
+        <span class="logo-initials">KO</span>
+        <span class="logo-name">Katherine Ochoa</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#inicio"    class="nav-link" id="link-inicio">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav-link" id="link-sobre">Sobre mí</a></li>
+        <li><a href="#softwares" class="nav-link" id="link-soft">Softwares</a></li>
+        <li><a href="#proyectos" class="nav-link" id="link-proy">Proyectos</a></li>
+        <li><a href="#educacion" class="nav-link" id="link-edu">Educación</a></li>
+        <li><a href="#experiencia" class="nav-link" id="link-exp">Experiencia</a></li>
+        <li><a href="#contacto"  class="nav-link" id="link-cont">Contacto</a></li>
+        <li>
+          <button id="dark-mode-btn" class="dark-mode-toggle" aria-label="Alternar modo oscuro" title="Modo oscuro">
+            <i class="fa-solid fa-moon" id="dark-icon"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="inicio" class="hero section-full" aria-label="Presentación">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-content animate-fadein">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring">
+          <img
+            src="assets/photo-placeholder.jpg"
+            alt="Fotografía de Katherine Ochoa"
+            class="hero-photo"
+            id="profile-photo"
+            onerror="this.style.display='none';document.getElementById('photo-fallback').style.display='flex';"
+          />
+          <div class="photo-fallback" id="photo-fallback">
+            <i class="fa-solid fa-user"></i>
+            <span>Tu foto aquí</span>
+          </div>
+        </div>
+        <div class="hero-badge">
+          <i class="fa-solid fa-drafting-compass"></i>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-eyebrow animate-slide-up delay-1">
+          <span class="dot-accent"></span>Estudiante de Arquitectura · UNI · Lima, Perú
+        </p>
+        <h1 class="hero-name animate-slide-up delay-2">Katherine<br/><em>Ochoa</em></h1>
+        <p class="hero-tagline animate-slide-up delay-3">
+          "Diseñando espacios que conectan<br/>naturaleza, tecnología y personas."
+        </p>
+        <p class="hero-intro animate-slide-up delay-4">
+          Arquitecta en formación apasionada por la arquitectura contemporánea, el diseño sostenible y la innovación urbana. Transformo análisis complejos en espacios que responden a las personas y su entorno.
+        </p>
+        <div class="hero-actions animate-slide-up delay-5">
+          <a href="#proyectos" class="btn btn-primary" id="hero-projects-btn">
+            <i class="fa-solid fa-compass-drafting"></i> Ver proyectos
+          </a>
+          <a href="#" class="btn btn-outline" id="hero-cv-btn" aria-label="Descargar CV (próximamente)">
+            <i class="fa-solid fa-download"></i> Descargar CV
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Explorar</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SOBRE MÍ ═══════════════════════════ -->
+  <section id="sobre-mi" class="section" aria-label="Sobre mí">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">01 — Perfil</span>
+        <h2 class="section-title">Sobre mí</h2>
+        <p class="section-subtitle">Conóceme un poco más</p>
+      </div>
+
+      <div class="cards-grid cards-2col">
+        <!-- Bio card -->
+        <div class="card card-glass card-large animate-card">
+          <div class="card-icon-header">
+            <i class="fa-solid fa-user-pen card-icon"></i>
+          </div>
+          <h3 class="card-title">Mi historia</h3>
+          <p class="card-text">
+            Me caracterizo por una rápida capacidad de aprendizaje, orden y adaptabilidad a distintos entornos de trabajo. He participado en experiencias académicas y formativas que incluyen el diseño y construcción a escala real de un elemento urbano, así como un intercambio académico internacional en Italia, donde pude ampliar mi enfoque sobre el análisis y resolución de problemáticas arquitectónicas desde distintas perspectivas culturales.
+          </p>
+        </div>
+
+        <!-- Traits cards wrapper -->
+        <div class="traits-grid">
+          <div class="card card-glass card-trait animate-card">
+            <i class="fa-solid fa-bolt card-trait-icon"></i>
+            <h4>Aprendizaje rápido</h4>
+            <p>Capacidad para asimilar herramientas y metodologías en entornos dinámicos.</p>
+          </div>
+          <div class="card card-glass card-trait animate-card">
+            <i class="fa-solid fa-layer-group card-trait-icon"></i>
+            <h4>Orden & método</h4>
+            <p>Trabajo estructurado orientado al detalle y a la calidad del resultado final.</p>
+          </div>
+          <div class="card card-glass card-trait animate-card">
+            <i class="fa-solid fa-earth-europe card-trait-icon"></i>
+            <h4>Visión global</h4>
+            <p>Intercambio académico en Italia: perspectivas internacionales en arquitectura.</p>
+          </div>
+          <div class="card card-glass card-trait animate-card">
+            <i class="fa-solid fa-city card-trait-icon"></i>
+            <h4>Escala real</h4>
+            <p>Experiencia en diseño y construcción de un elemento urbano a escala real.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SOFTWARES ═══════════════════════════ -->
+  <section id="softwares" class="section section-alt" aria-label="Softwares">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">02 — Habilidades técnicas</span>
+        <h2 class="section-title">Softwares</h2>
+        <p class="section-subtitle">Herramientas con las que trabajo</p>
+      </div>
+
+      <div class="cards-grid software-grid">
+        <!-- BIM / CAD -->
+        <div class="card card-glass card-soft animate-card" id="sw-revit">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/color/64/autodesk-revit.png" alt="Revit" class="sw-icon" onerror="this.src='https://img.icons8.com/ios/64/building.png'" />
+          </div>
+          <span class="sw-name">Revit</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Revit: 75%">
+            <div class="sw-bar" style="--level:75"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-autocad">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/color/64/autocad.png" alt="AutoCAD" class="sw-icon" onerror="this.src='https://img.icons8.com/ios/64/blueprint.png'" />
+          </div>
+          <span class="sw-name">AutoCAD</span>
+          <div class="sw-bar-wrap" aria-label="Nivel AutoCAD: 85%">
+            <div class="sw-bar" style="--level:85"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-sketchup">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/color/64/sketchup.png" alt="SketchUp" class="sw-icon" onerror="this.src='https://img.icons8.com/ios/64/3d-object.png'" />
+          </div>
+          <span class="sw-name">SketchUp</span>
+          <div class="sw-bar-wrap" aria-label="Nivel SketchUp: 80%">
+            <div class="sw-bar" style="--level:80"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-rhino">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/ios-filled/64/rhinoceros.png" alt="Rhinoceros" class="sw-icon sw-icon-fallback" />
+          </div>
+          <span class="sw-name">Rhinoceros</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Rhinoceros: 65%">
+            <div class="sw-bar" style="--level:65"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-grasshopper">
+          <div class="sw-icon-wrap">
+            <i class="fa-solid fa-bezier-curve sw-icon-fa"></i>
+          </div>
+          <span class="sw-name">Grasshopper</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Grasshopper: 55%">
+            <div class="sw-bar" style="--level:55"></div>
+          </div>
+        </div>
+
+        <!-- Rendering -->
+        <div class="card card-glass card-soft animate-card" id="sw-lumion">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/color/64/lumion.png" alt="Lumion" class="sw-icon" onerror="this.src='https://img.icons8.com/ios/64/sun.png'" />
+          </div>
+          <span class="sw-name">Lumion</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Lumion: 80%">
+            <div class="sw-bar" style="--level:80"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-enscape">
+          <div class="sw-icon-wrap">
+            <i class="fa-solid fa-cube sw-icon-fa"></i>
+          </div>
+          <span class="sw-name">Enscape</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Enscape: 70%">
+            <div class="sw-bar" style="--level:70"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-d5">
+          <div class="sw-icon-wrap">
+            <i class="fa-solid fa-5 sw-icon-fa"></i>
+          </div>
+          <span class="sw-name">D5 Render</span>
+          <div class="sw-bar-wrap" aria-label="Nivel D5 Render: 65%">
+            <div class="sw-bar" style="--level:65"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-twinmotion">
+          <div class="sw-icon-wrap">
+            <i class="fa-solid fa-film sw-icon-fa"></i>
+          </div>
+          <span class="sw-name">Twinmotion</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Twinmotion: 60%">
+            <div class="sw-bar" style="--level:60"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-vray">
+          <div class="sw-icon-wrap">
+            <i class="fa-solid fa-sun sw-icon-fa"></i>
+          </div>
+          <span class="sw-name">V-Ray</span>
+          <div class="sw-bar-wrap" aria-label="Nivel V-Ray: 60%">
+            <div class="sw-bar" style="--level:60"></div>
+          </div>
+        </div>
+
+        <!-- Adobe -->
+        <div class="card card-glass card-soft animate-card" id="sw-ps">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/color/64/adobe-photoshop.png" alt="Photoshop" class="sw-icon" />
+          </div>
+          <span class="sw-name">Photoshop</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Photoshop: 75%">
+            <div class="sw-bar" style="--level:75"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-ai">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/color/64/adobe-illustrator.png" alt="Illustrator" class="sw-icon" />
+          </div>
+          <span class="sw-name">Illustrator</span>
+          <div class="sw-bar-wrap" aria-label="Nivel Illustrator: 70%">
+            <div class="sw-bar" style="--level:70"></div>
+          </div>
+        </div>
+
+        <div class="card card-glass card-soft animate-card" id="sw-id">
+          <div class="sw-icon-wrap">
+            <img src="https://img.icons8.com/color/64/adobe-indesign.png" alt="InDesign" class="sw-icon" />
+          </div>
+          <span class="sw-name">InDesign</span>
+          <div class="sw-bar-wrap" aria-label="Nivel InDesign: 70%">
+            <div class="sw-bar" style="--level:70"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PROYECTOS ═══════════════════════════ -->
+  <section id="proyectos" class="section" aria-label="Proyectos">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">03 — Portafolio</span>
+        <h2 class="section-title">Proyectos</h2>
+        <p class="section-subtitle">Trabajos académicos y personales</p>
+      </div>
+
+      <div class="cards-grid cards-1col">
+        <article
+          class="card card-glass card-project animate-card"
+          id="project-baratillo"
+          role="button"
+          tabindex="0"
+          aria-label="Ver proyecto: Centro Comercial Cultural Baratillo"
+          onclick="openModal('modal-baratillo')"
+          onkeydown="if(event.key==='Enter'||event.key===' ')openModal('modal-baratillo')"
+        >
+          <div class="project-image-wrap">
+            <div class="project-image-placeholder" aria-hidden="true">
+              <i class="fa-solid fa-building-columns"></i>
+              <span>Imagen de proyecto</span>
+            </div>
+            <div class="project-overlay">
+              <span class="project-cta"><i class="fa-solid fa-expand"></i> Ver proyecto</span>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">Arquitectura Comercial</span>
+              <span class="tag">Rehabilitación Urbana</span>
+              <span class="tag">Diseño Cultural</span>
+            </div>
+            <h3 class="project-title">Centro Comercial Cultural "Baratillo"</h3>
+            <p class="project-location">
+              <i class="fa-solid fa-location-dot"></i> Centro Histórico del Rímac, Lima
+            </p>
+            <p class="project-description">
+              Desarrollo de proyecto arquitectónico a partir del análisis urbano y diagnóstico del Centro Histórico del Rímac. Se identificó la necesidad de incorporar una actividad estructurante capaz de reactivar el sector, proponiendo un centro comercial-cultural que dialogue con la memoria histórica del lugar.
+            </p>
+            <div class="project-footer">
+              <span class="project-year">
+                <i class="fa-regular fa-calendar"></i> 2024
+              </span>
+              <span class="project-open-hint">
+                Clic para ver detalles <i class="fa-solid fa-arrow-right"></i>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ EDUCACIÓN ═══════════════════════════ -->
+  <section id="educacion" class="section section-alt" aria-label="Educación">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">04 — Formación</span>
+        <h2 class="section-title">Educación</h2>
+        <p class="section-subtitle">Mi trayectoria académica</p>
+      </div>
+
+      <!-- Timeline educación -->
+      <div class="timeline" role="list">
+        <div class="timeline-item animate-card" role="listitem">
+          <div class="timeline-dot">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-content card card-glass">
+            <span class="timeline-period">2018 — Actualidad</span>
+            <h3 class="timeline-title">Universidad Nacional de Ingeniería</h3>
+            <p class="timeline-sub">Facultad de Arquitectura, Urbanismo y Artes</p>
+            <div class="timeline-badge">
+              <i class="fa-solid fa-trophy"></i> Ingreso por CEPRE · Primer Puesto
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-card" role="listitem">
+          <div class="timeline-dot">
+            <i class="fa-solid fa-plane"></i>
+          </div>
+          <div class="timeline-content card card-glass">
+            <span class="timeline-period">Intercambio académico</span>
+            <h3 class="timeline-title">Experiencia Internacional — Italia</h3>
+            <p class="timeline-sub">Análisis y resolución de problemáticas arquitectónicas desde perspectivas culturales diversas</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificados -->
+      <div class="edu-subsection">
+        <h3 class="edu-subsection-title"><i class="fa-solid fa-certificate"></i> Certificados</h3>
+        <div class="cards-grid cards-3col">
+          <div class="card card-glass card-cert animate-card" id="cert-comercial">
+            <i class="fa-solid fa-store card-cert-icon"></i>
+            <h4>Diseño de Espacios Comerciales</h4>
+            <p>Certificado de especialización en diseño de espacios enfocados al comercio.</p>
+          </div>
+          <div class="card card-glass card-cert animate-card" id="cert-cocina">
+            <i class="fa-solid fa-utensils card-cert-icon"></i>
+            <h4>Diseño de Cocina</h4>
+            <p>Certificado en planificación y diseño funcional de espacios culinarios.</p>
+          </div>
+          <div class="card card-glass card-cert animate-card card-cert-placeholder" id="cert-plus">
+            <i class="fa-solid fa-plus card-cert-icon"></i>
+            <h4>Próximamente</h4>
+            <p>Espacio preparado para nuevos certificados.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Idiomas -->
+      <div class="edu-subsection">
+        <h3 class="edu-subsection-title"><i class="fa-solid fa-language"></i> Idiomas</h3>
+        <div class="cards-grid cards-3col">
+          <div class="card card-glass card-lang animate-card" id="lang-es">
+            <div class="lang-flag" aria-hidden="true">🇵🇪</div>
+            <h4>Español</h4>
+            <p class="lang-level">Nativo</p>
+            <div class="lang-dots" aria-label="Nivel: Nativo — 5/5">
+              <span class="dot filled"></span><span class="dot filled"></span>
+              <span class="dot filled"></span><span class="dot filled"></span>
+              <span class="dot filled"></span>
+            </div>
+          </div>
+          <div class="card card-glass card-lang animate-card" id="lang-en">
+            <div class="lang-flag" aria-hidden="true">🇬🇧</div>
+            <h4>Inglés</h4>
+            <p class="lang-level">Básico</p>
+            <div class="lang-dots" aria-label="Nivel: Básico — 2/5">
+              <span class="dot filled"></span><span class="dot filled"></span>
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+          </div>
+          <div class="card card-glass card-lang animate-card" id="lang-it">
+            <div class="lang-flag" aria-hidden="true">🇮🇹</div>
+            <h4>Italiano</h4>
+            <p class="lang-level">Básico</p>
+            <div class="lang-dots" aria-label="Nivel: Básico — 2/5">
+              <span class="dot filled"></span><span class="dot filled"></span>
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ EXPERIENCIA ═══════════════════════════ -->
+  <section id="experiencia" class="section" aria-label="Experiencia profesional">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">05 — Trayectoria</span>
+        <h2 class="section-title">Experiencia</h2>
+        <p class="section-subtitle">Próximamente</p>
+      </div>
+
+      <div class="timeline" role="list">
+        <div class="timeline-item timeline-empty animate-card" role="listitem">
+          <div class="timeline-dot timeline-dot-empty">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <div class="timeline-content card card-glass card-empty-state">
+            <i class="fa-regular fa-clock exp-empty-icon"></i>
+            <h3>En construcción</h3>
+            <p>Muy pronto se agregarán experiencias profesionales. Mientras tanto, cada proyecto académico es un paso hacia la práctica profesional.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
+  <section id="contacto" class="section section-alt" aria-label="Contacto">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">06 — Hablemos</span>
+        <h2 class="section-title">Contacto</h2>
+        <p class="section-subtitle">¿Tienes un proyecto en mente? Escríbeme.</p>
+      </div>
+
+      <div class="cards-grid cards-2col contact-grid">
+        <!-- Info de contacto -->
+        <div class="card card-glass card-large contact-info animate-card">
+          <h3 class="card-title">Información de contacto</h3>
+
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/51989990011" class="contact-value" id="whatsapp-link" target="_blank" rel="noopener noreferrer">+51 989 990 011</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <span class="contact-label">Correo electrónico</span>
+              <a href="mailto:tu@correo.com" class="contact-value" id="email-link">tu@correo.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-wrap">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <span class="contact-label">Ubicación</span>
+              <span class="contact-value">Lima, Perú</span>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <a href="https://www.linkedin.com/in/katherinevanessaochoavelasquez/" class="social-btn" id="linkedin-btn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Katherine Ochoa">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="#" class="social-btn social-btn-placeholder" id="instagram-btn" aria-label="Instagram (próximamente)">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Botones acción -->
+        <div class="card card-glass card-large contact-actions animate-card">
+          <h3 class="card-title">Escríbeme ahora</h3>
+          <p class="card-text">Estoy disponible para colaboraciones académicas, prácticas profesionales y proyectos de diseño.</p>
+
+          <a href="https://wa.me/51989990011?text=Hola%20Katherine%2C%20me%20interesa%20contactarte%20sobre..." class="btn btn-primary btn-block" id="contact-whatsapp-btn" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i> Escribir por WhatsApp
+          </a>
+
+          <a href="mailto:tu@correo.com?subject=Contacto%20desde%20tu%20portafolio" class="btn btn-outline btn-block" id="contact-email-btn">
+            <i class="fa-solid fa-envelope"></i> Enviar correo
+          </a>
+
+          <div class="contact-note">
+            <i class="fa-solid fa-circle-info"></i>
+            Respondo en menos de 24 horas.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-copy">
+        © 2025 <strong>Katherine Ochoa</strong> · Diseñado con <i class="fa-solid fa-heart" style="color:var(--accent-olive)"></i> en Lima, Perú
+      </p>
+      <p class="footer-tagline">Diseñando espacios que conectan naturaleza, tecnología y personas.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════ MODAL PROYECTO ═══════════════════════════ -->
+  <div
+    class="modal-overlay"
+    id="modal-baratillo"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Proyecto: Centro Comercial Cultural Baratillo"
+    tabindex="-1"
+    onclick="if(event.target===this)closeModal('modal-baratillo')"
+  >
+    <div class="modal-panel">
+      <button class="modal-close" onclick="closeModal('modal-baratillo')" aria-label="Cerrar modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-scroll">
+        <!-- Header del modal -->
+        <div class="modal-hero">
+          <div class="modal-image-placeholder" aria-hidden="true">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Render / Imagen principal del proyecto</span>
+          </div>
+          <div class="modal-hero-text">
+            <div class="project-tags">
+              <span class="tag">Arquitectura Comercial</span>
+              <span class="tag">Rehabilitación Urbana</span>
+            </div>
+            <h2 class="modal-title">Centro Comercial Cultural "Baratillo"</h2>
+            <div class="modal-meta-row">
+              <span><i class="fa-solid fa-location-dot"></i> Centro Histórico del Rímac, Lima</span>
+              <span><i class="fa-regular fa-calendar"></i> 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <!-- Descripción completa -->
+          <section class="modal-section" aria-label="Descripción">
+            <h3><i class="fa-solid fa-file-lines"></i> Descripción del proyecto</h3>
+            <p>
+              Desarrollo de proyecto arquitectónico a partir del análisis urbano y diagnóstico del Centro Histórico del Rímac. Se identificó la necesidad de incorporar una actividad estructurante capaz de reactivar el sector, proponiendo un centro comercial-cultural que dialogue con la memoria histórica del lugar.
+            </p>
+            <p>
+              La propuesta aborda la integración formal con el entorno mediante el tratamiento de fachada, cuidando la continuidad con las preexistencias, la proporción y la escala de la composición. Se plantea una envolvente permeable y rítmica que refuerza la relación interior-exterior.
+            </p>
+            <p>
+              El diseño interior prioriza la apertura espacial, logrando amplitud y conexión urbana sin exceder las alturas máximas normativas.
+            </p>
+          </section>
+
+          <!-- Ficha técnica -->
+          <section class="modal-section" aria-label="Ficha técnica">
+            <h3><i class="fa-solid fa-clipboard-list"></i> Ficha técnica</h3>
+            <div class="modal-specs">
+              <div class="spec-item"><span class="spec-label">Ubicación</span><span class="spec-val">Centro Histórico del Rímac, Lima, Perú</span></div>
+              <div class="spec-item"><span class="spec-label">Año</span><span class="spec-val">2024</span></div>
+              <div class="spec-item"><span class="spec-label">Tipo</span><span class="spec-val">Centro Comercial Cultural</span></div>
+              <div class="spec-item"><span class="spec-label">Software</span><span class="spec-val">AutoCAD · Revit · Lumion · Photoshop</span></div>
+            </div>
+          </section>
+
+          <!-- Galería placeholder -->
+          <section class="modal-section" aria-label="Galería de imágenes">
+            <h3><i class="fa-solid fa-images"></i> Galería</h3>
+            <div class="modal-gallery">
+              <div class="gallery-placeholder" aria-label="Espacio para imagen de galería 1">
+                <i class="fa-solid fa-image"></i><span>Render exterior</span>
+              </div>
+              <div class="gallery-placeholder" aria-label="Espacio para imagen de galería 2">
+                <i class="fa-solid fa-image"></i><span>Render interior</span>
+              </div>
+              <div class="gallery-placeholder" aria-label="Espacio para imagen de galería 3">
+                <i class="fa-solid fa-image"></i><span>Planta general</span>
+              </div>
+              <div class="gallery-placeholder" aria-label="Espacio para imagen de galería 4">
+                <i class="fa-solid fa-image"></i><span>Elevaciones</span>
+              </div>
+              <div class="gallery-placeholder" aria-label="Espacio para imagen de galería 5">
+                <i class="fa-solid fa-image"></i><span>Detalles constructivos</span>
+              </div>
+              <div class="gallery-placeholder" aria-label="Espacio para video de galería 6">
+                <i class="fa-solid fa-film"></i><span>Video recorrido</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Memoria descriptiva placeholder -->
+          <section class="modal-section" aria-label="Memoria descriptiva">
+            <h3><i class="fa-solid fa-book-open"></i> Memoria descriptiva</h3>
+            <div class="modal-memory-placeholder">
+              <i class="fa-solid fa-file-pdf"></i>
+              <p>Memoria descriptiva — próximamente disponible</p>
+              <button class="btn btn-outline" disabled aria-disabled="true">
+                <i class="fa-solid fa-download"></i> Descargar PDF
+              </button>
+            </div>
+          </section>
+
+          <!-- Planos placeholder -->
+          <section class="modal-section" aria-label="Planos">
+            <h3><i class="fa-solid fa-drafting-compass"></i> Planos</h3>
+            <div class="modal-gallery modal-gallery-plans">
+              <div class="gallery-placeholder" aria-label="Planta baja">
+                <i class="fa-solid fa-layer-group"></i><span>Planta baja</span>
+              </div>
+              <div class="gallery-placeholder" aria-label="Planta típica">
+                <i class="fa-solid fa-layer-group"></i><span>Planta típica</span>
+              </div>
+              <div class="gallery-placeholder" aria-label="Cortes">
+                <i class="fa-solid fa-scissors"></i><span>Cortes</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scroll-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso de lectura"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
